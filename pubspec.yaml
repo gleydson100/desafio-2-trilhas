@@ -1,0 +1,19 @@
+name: quiz_galactico
+description: >-
+  Quiz Galáctico — jogo de perguntas e respostas sobre astronomia e
+  exploração espacial que roda no terminal, feito em Dart.
+version: 1.0.0
+repository: https://github.com/gleydson100/desafio-2-trilhas
+publish_to: none
+
+# Versão mínima do Dart: 3.0. Assim o projeto roda tanto em SDKs novos
+# quanto em instalações um pouco mais antigas (ex.: computadores da escola).
+environment:
+  sdk: ^3.0.0
+
+# O jogo usa apenas as bibliotecas que já vêm com o Dart (dart:io e dart:math),
+# então não precisa de dependências externas.
+
+dev_dependencies:
+  lints: '>=3.0.0 <7.0.0'
+  test: ^1.24.0

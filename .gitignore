@@ -1,0 +1,6 @@
+# https://dart.dev/tools/private-files
+# Created by `dart pub`
+.dart_tool/
+
+# Ranking de jogadores gerado ao jogar (fica só no computador de cada um)
+ranking.txt
